@@ -1,0 +1,21 @@
+venv/
+__pycache__/
+*.pyc
+*.key
+*.pem
+.env
+encryption.log
+
+#venv/: This ignores the virtual environment directory created for the Python project. A virtual environment isolates a project's dependencies from the system's global Python packages. It is intentionally excluded from version control because it's specific to the developer's local machine and can be easily recreated by running a setup command.
+
+#__pycache__/: This is a directory that Python automatically creates to store compiled bytecode files (.pyc files) for faster loading of modules. Since these files are generated automatically and can be recreated, there is no need to track them in version control.
+
+#*.pyc: This is a wildcard rule to ignore all files ending with the .pyc extension. These are the compiled bytecode files that Python generates for optimization. For older versions of Python, .pyc files may be created directly in the same directory as the .py source file, rather than inside a __pycache__ directory.
+
+#*.key: This ignores any files with a .key extension. In a software project, .key files typically contain sensitive encryption or license keys that should never be stored in a public or private repository.
+
+#*.pem: Similar to .key, this ignores all files with a .pem extension. PEM (Privacy Enhanced Mail) is a container format often used for cryptographic keys, certificates, and certificate signing requests, which should be kept confidential.
+
+#.env: This ignores the .env file, which is a plain text file used to store environment variables for a project. These variables often contain sensitive information like API keys, database credentials, or secret keys, and should not be committed to a repository.
+
+#encryption.log: This specifically ignores a log file named encryption.log. Log files are typically generated at runtime for debugging or audit purposes and don't need to be tracked in version control, especially if they contain sensitive information about encryption events. 
