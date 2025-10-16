@@ -5,6 +5,9 @@ __pycache__/
 *.pem
 .env
 encryption.log
+env.bak/
+venv.bak/
+.vscode/
 
 #venv/: This ignores the virtual environment directory created for the Python project. A virtual environment isolates a project's dependencies from the system's global Python packages. It is intentionally excluded from version control because it's specific to the developer's local machine and can be easily recreated by running a setup command.
 
